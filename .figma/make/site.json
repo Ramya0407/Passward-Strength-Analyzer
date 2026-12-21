@@ -1,0 +1,10 @@
+{
+  "description": "Evaluates password strength and security in real-time while providing personalized recommendations. Includes a password generator, security best practices, and educational resources for protecting digital identities.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
